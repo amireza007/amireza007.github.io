@@ -3,28 +3,19 @@
 icon: fas fa-info-circle
 order: 4
 ---
-## Hello! My name is Amirreza Taghizadeh.
+## Hello 
+My name is Amirreza Taghizadeh. I have BSc. in Math and its applications and a CS MSc degree, systems theory field.
 
-<font size="3px">
-I love video games, especially NPC Ai. I code in C# (Unity) and C++.
-</font>
+I am making a project to solve AGV conflict-free routing and container dispatching and scheduling them in a bidirectional see port. I'm using CPLEX concert API in C++ to make my MIP model and compare my heuristic algorithm against a commercial software.
 
+In general, I like path-finding algorithms, such as A* heuristic and Traveling Salesman Problems algorithms.
 
-### Academic Background
-<font size='3px'>
-I hold a Bachelor's degree in Applied Mathematics from AmirKabir University. I am interested in Linear Algebra. I also like optimization algorithms such as Network Simplex and Branch-and-Bound to solve MIP models for VRP in sea ports.
-</font>
+I have updated a decision support system software for AGVs (DSS-AGV), which was originally created and implemented by my Master's Advisor Prof. Hassan Rashidi. The original software is ancient and written in c++ 5 with the use of c++builder5 from Embarcadero. I updated it to c++14 via RADStudio 11.4 version. I updated all of its out-of-date DBs that were in Paradox into SQLite. Instead of DBExplorer, I used FireDAC, which is a more modern DB access handler. Moreover, for better testing random cases, I made some buttons to the app. For making installers, I also used `inno setup`. (NONW OF THESE IS DONE WITH AI CODING JUNK!) 
 
-### Games Research
-<font size='3px'>
-My main research interest is NPC Ai. I am currently studying a project conducted by W. Alenezi & C. Verbrugge. It is a Unity stealth game, proposing a new strategy for NPC pathfinding in Stealth games based on a skeleton based approach.
-</font>
+The static part of DSS-AGV works as expected but the Dynamic Approach is deactivated because there are some info about test ports might not available to me (such as junctions). I also would like to integrate some CPLEX into the app to see if the answer and math are sound and how well the NSA implementation performs against a commercial solver.
 
-### Games Developed
-<font size='3px'>
-I have developed a runner casual game, which is basically the amalgamation of Subway Surfers with limiting player’s Field of View. We aim to make it endless and implement Dynamic Difficulty techniques.<br />
-My next goal is to develop a stealth game to employ techniques used by Mr. Alenezi and test it with similar approaches used in Third Eye Crime game.
-</font>
+I hope to be soon free from this AGV scheduling none-sense and start developing cool Ai systems for stealth games and NPC pathfinding... ()
+
 ### Checkout my games
 [amireza007.itch.io](https://amireza007.itch.io/)
 
