@@ -14,7 +14,7 @@ I have updated a decision support system software for AGVs (DSS-AGV), which was 
 
 The static part of DSS-AGV works as expected but the Dynamic Approach is deactivated because there are some info about test ports might not available to me (such as junctions). I also would like to integrate some CPLEX into the app to see if the answer and math are sound and how well the NSA implementation performs against a commercial solver.
 
-I hope to be soon free from this AGV scheduling none-sense and start developing cool Ai systems for stealth games and NPC pathfinding... ()
+I hope to be soon free from this AGV scheduling none-sense and start developing cool Ai systems for stealth games and NPC path-finding... 
 
 ### Checkout my games
 [amireza007.itch.io](https://amireza007.itch.io/)
