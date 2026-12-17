@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "recommendations": [
     // Liquid tags auto-complete
     "killalau.vscode-liquid-snippets",
@@ -10,4 +11,7 @@
     "stylelint.vscode-stylelint",
     "yzhang.markdown-all-in-one"
   ]
+=======
+  "recommendations": ["ms-vscode-remote.remote-containers"]
+>>>>>>> v7.6.0
 }

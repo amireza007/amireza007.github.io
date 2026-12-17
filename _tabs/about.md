@@ -3,6 +3,7 @@
 icon: fas fa-info-circle
 order: 4
 ---
+<<<<<<< HEAD
 ## Hello 
 My name is Amirreza Taghizadeh. I have BSc. in Math and its applications and a CS MSc degree, systems theory field.
 
@@ -22,3 +23,8 @@ I hope to be soon free from this AGV scheduling none-sense and start developing 
 ### Contact me:
 
 [taghizadeh.a.2015@gmail.com](mailto:taghizadeh.a.2015@gmail.com)
+=======
+
+> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
+{: .prompt-tip }
+>>>>>>> v7.6.0
